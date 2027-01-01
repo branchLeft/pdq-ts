@@ -3,7 +3,7 @@
   "version": "0.0.0",
   "private": true,
   "packageManager": "pnpm@11.17.0",
-  "description": "PLACEHOLDER_PACKAGE_DESCRIPTION",
+  "description": "Meta's PDQ image hash in TypeScript, with no runtime dependencies.",
   "license": "BSD-3-Clause",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
